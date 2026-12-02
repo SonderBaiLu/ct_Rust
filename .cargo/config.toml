@@ -1,0 +1,3 @@
+[build]
+# MinGW 的 ld.exe 无法处理包含中文的路径，构建产物放到纯 ASCII 路径下
+target-dir = "D:/ct_rust_target"
