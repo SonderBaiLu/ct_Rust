@@ -1,3 +1,4 @@
-[build]
-# MinGW 的 ld.exe 无法处理包含中文的路径，构建产物放到纯 ASCII 路径下
-target-dir = "D:/ct_rust_target"
+# 注意：以下 target-dir 仅适用于 Windows（MinGW 的 ld.exe 无法处理含中文的路径）。
+# 在 Linux/macOS 上请保持注释状态，否则 cargo 会因路径中的 ":" 报错。
+# [build]
+# target-dir = "D:/ct_rust_target"
